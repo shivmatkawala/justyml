@@ -1,0 +1,9 @@
+---
+- name: Create a folder in containers
+  hosts: containers
+  tasks:
+    - name: Ensure the folder exists
+      file:
+        path: /root/sarvana
+        state: directory
+        mode: '0755'

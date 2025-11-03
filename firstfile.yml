@@ -1,0 +1,22 @@
+---
+
+# write a students information:-
+
+- Srimanth:
+    fullname: srimanth reddy
+    course: aws devops
+    city: hyderbabd
+    experience: 5 years
+
+
+- Saqib:
+    fathername: farukh
+    courses: 
+        - Python
+        - Java
+        - C
+        - Go Lang
+    city: Dehardoon 
+    experience: 4 years
+    isMarried: True
+    

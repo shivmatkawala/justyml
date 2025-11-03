@@ -1,0 +1,12 @@
+---
+- name: Sarvana creating first file in remote machine
+  hosts: containers
+  remote_user: root
+  tasks:
+    - name: Sarvana is creating python1.py inside /root/sarvana
+      file:
+        path: /root/sarvana/python1.py
+        state: touch
+        owner: root
+        group: root
+        mode: '0777'

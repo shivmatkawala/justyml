@@ -1,0 +1,54 @@
+---
+# list of students
+
+- shivkimar
+- saraswati
+- yashwanth
+- jaggi
+
+################################################
+
+
+#key-value pair
+
+- Person:
+    name: kumar
+    age: 23
+    school: st. Xavier
+    skill:
+      - rangoli
+      - painting
+      - singing
+
+
+#################################
+
+- Python: 
+    version: 3.8
+    is_open: True
+    designed_by: Van De Rossum
+    used_for:
+      - AI/ML
+      - Data Science
+      - Software Development
+      - Automation
+
+
+####################################
+
+- devops:
+    trainer: shiva kumar
+    students:
+      - sarvana
+      - varsha
+      - zeeshan
+      - triveni
+
+#################################
+
+- project1:
+    is_full_stack: True
+    frontend: Angular
+    backend: paython
+    framework: Django
+    
